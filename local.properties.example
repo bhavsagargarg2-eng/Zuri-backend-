@@ -1,0 +1,2 @@
+# अपना deployed HTTPS backend URL यहां डालें (उदाहरण केवल):
+ZURI_BACKEND_URL=https://your-domain.example
